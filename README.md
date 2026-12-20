@@ -12,13 +12,13 @@
 
 ---
 
-Guided Decisions helps you evaluate a claim or compare options when budget, timing, evidence, or approval could change the answer. Give your agent the choice you’re facing, the constraints, and the evidence you already have.
+Guided Decisions gives your agent guidelines for comparing options, checking a claim, or deciding what to do next. Tell it what you want to achieve, which requirements matter, and what you already know. It can make a recommendation, explain the evidence behind it, and say what would change the answer.
 
 ## When to use it
 
-- **Choose between options.** Compare vendor quotes, rollout sizes, or delivery plans against the same budget, deadline, and requirements.
-- **Check a claim.** Ask whether two measurements cover the same users and conditions before using them to justify a change.
-- **Revisit a decision.** Bring back an approved plan when a fee, deadline, or requirement changes. The skill identifies what the earlier approval covered and what needs a fresh decision.
+- **Choose between options.** Compare implementation approaches, rollout plans, schedules, or offers against the same requirements.
+- **Check a claim.** Check whether a benchmark, report, or source supports the claim under the conditions that matter.
+- **Revisit a decision.** Bring back an earlier decision when a test result, deadline, or requirement changes. The skill identifies what the earlier approval covered and what needs a fresh decision.
 
 ## What you get
 
@@ -30,7 +30,7 @@ Routine questions get a short answer. Consequential choices can get a closer com
 
 ## Example decision
 
-You approved a 100-seat pilot with a $500 cap. The vendor later adds a mandatory $120 fee and offers 80 seats for $500, including fees. If 80 is your minimum, the recommendation is to choose the 80-seat plan, pending fresh approval. The recommendation explains why the old approval no longer covers the changed terms and makes the new approval step explicit.
+You are deciding whether a new search implementation is ready to roll out. One test measured all queries, including cold starts. Another measured only successful queries after the cache warmed up. The agent flags the difference, recommends holding the rollout decision, and identifies the comparison that could settle it. Run both versions against the same queries and cache conditions, then check speed and error rates against the release criteria.
 
 Give the agent the decision, your hard requirements, and any quotes, records, or measurements it can check. You can ask for a one-line answer, a comparison, or a decision brief. If you want to resume the decision later, you can opt into project notes.
 
@@ -41,17 +41,21 @@ Copy the whole [guided-decisions folder](skills/guided-decisions) into your agen
 ## Quick start
 
 ```text
-Use Guided Decisions to choose a vendor for Thursday.
-Our cap is $500 including fees. Compare both quotes against the deadline
-and budget, explain your recommendation, and say what needs approval.
-Keep the answer in this chat.
+Use Guided Decisions to compare the two options below.
+My goal is [outcome]. The hard requirements are [limits or conditions].
+Use [evidence] and explain which option you recommend, what would change
+your recommendation, and what I can do next. Keep the answer in this chat.
 ```
 
 Invoke the skill explicitly by name. In Codex, use `$guided-decisions`. [More example prompts](examples/README.md) cover changed terms and evidence that cannot yet support a claim.
 
 ## Guided family
 
-[Guided Build](https://github.com/ahmed-samir-alayan/Guided-Build) · [Guided UI](https://github.com/ahmed-samir-alayan/Guided-UI)
+Guided is a family of reusable guidelines for AI agents. Each skill teaches the agent what to inspect, how to handle the task, and how to check its result.
+
+- [Guided Build](https://github.com/ahmed-samir-alayan/Guided-Build) — Evaluate and verify application changes.
+- [Guided UI](https://github.com/ahmed-samir-alayan/Guided-UI) — Build walkthroughs that help people use a product.
+- **Guided Decisions** — Compare options and make evidence-backed recommendations.
 
 ## Author and license
 

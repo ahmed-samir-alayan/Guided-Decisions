@@ -1,5 +1,22 @@
 # Example prompts
 
+## Choose an implementation approach
+
+```text
+Use Guided Decisions to compare background jobs with synchronous processing
+for our exports. The request needs to return within two seconds and users
+need a way to recover a failed export. Use the measurements I included.
+Recommend an approach and identify the smallest test needed before rollout.
+```
+
+## Find a workable schedule
+
+```text
+Use Guided Decisions to choose a rehearsal slot from the studio schedule.
+We need 45 minutes and step-free access. One slot is provisional.
+Tell me what we can book now and what would need confirmation.
+```
+
 ## Compare two offers
 
 ```text
