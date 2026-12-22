@@ -1,3 +1,5 @@
+> **Guided Decisions has moved to [Guided](https://github.com/ahmed-samir-alayan/Guided/blob/main/docs/guided-decisions/README.md).** Find current installation instructions and updates there.
+
 <p align="center">
   <a href="docs/assets/cover.png"><img src="docs/assets/cover.webp" alt="Guided Decisions. Evidence before the call. A skill by Eng. Ahmed Samir." width="100%"></a>
 </p>
